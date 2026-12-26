@@ -30,7 +30,7 @@
     <packaging>pom</packaging>
 
     <properties>
-        <languagetool.version>6.9.4</languagetool.version>
+        <languagetool.version>6.9.5</languagetool.version>
     </properties>
 
     <modules>
